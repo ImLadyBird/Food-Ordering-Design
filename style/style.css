@@ -199,3 +199,114 @@ nav ul {
     margin: 0 24px;
   } 
 }
+.section-one-first-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 40px;
+    gap: 30px;
+}
+.section-one-first-div h1{
+    font-size: 3rem;
+    color: white;
+    font-weight: 700;
+    text-align: center;
+}
+.section-one-first-div h1 span{
+    color: rgb(255, 60, 60);
+}
+.section-one-first-div p{
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: white;
+    opacity: 80%;
+    text-align: center;
+    padding: 0 20px;
+    line-height: 120%;
+    max-width: 800px;
+}
+.section-one-second-div{
+    display: flex;
+    flex-direction: column;
+    padding: 0 60px;
+    gap: 90px;
+}
+.section-one-second-div-top{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 90px;
+    margin-bottom: 150px;
+}
+.section-one-second-div-top > div{
+    background: linear-gradient(179.69deg, rgba(255, 255, 255, 0.304) -40.53%, #f54747e5 303.75%);
+    border-radius: 20px;
+    text-align: center;
+    padding: 0 50px;
+    margin-top: 80px;
+    color: white;
+}
+.card-pic{
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.card-pic img{
+    position: absolute;
+    top: -130px;
+}
+.points-image{
+    margin: 130px 0 30px 0;
+}
+.section-one-second-div-top h3{
+    color: #F65F5F;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+.section-one-second-div div p{
+    color: #FFFFFF;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 150%;
+    opacity: 80%;
+    margin-bottom: 60px;
+}
+.card-button{
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.card-button button{
+    position: absolute;
+    bottom: -19px;
+    background-color: #F65F5F;
+    border-radius: 100px;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    font-size: 1.3rem;
+    
+}
+@media only screen and (min-width: 900px){
+    .section-one-second-div , .section-one-second-div-top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 0px;
+    gap: 18px;
+    }
+    .section-one-second-div{
+        padding: 0 30px;
+    }
+}
+@media screen and (min-width : 600px) and (max-width : 899px){
+    .section-one-second-div-top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 0px;
+    gap: 18px;
+    }
+}
