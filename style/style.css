@@ -44,7 +44,7 @@ nav ul {
     width: 36px;
     height: 27px;
 }
-@media only screen and (min-width: 992px) {
+@media only screen and (min-width: 900px) {
   nav ul {
     display: block;
     display: flex;
@@ -68,6 +68,12 @@ nav ul {
 }
 .header-first-div > img{
     width: 100%;
+}
+.red{
+    color: #F65F5F;
+}
+.orange{
+    color: #FDCE77;
 }
 .favorite{
     display: inline-flex;
@@ -174,7 +180,7 @@ nav ul {
     font-size: 1.2rem;
     font-weight: 400;
 }
-@media only screen and (min-width: 992px) {
+@media only screen and (min-width: 900px) {
   header {
     display: flex;
     flex-direction: row;
@@ -214,7 +220,7 @@ nav ul {
     text-align: center;
 }
 .section-one-first-div h1 span{
-    color: rgb(255, 60, 60);
+    color: #F65F5F;
 }
 .section-one-first-div p{
     font-size: 1.1rem;
