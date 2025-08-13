@@ -380,6 +380,7 @@ nav ul {
     padding: 10px 20px;
     border: none;
     font-size: 1.1rem;
+    max-width: 120px;
 }
 .section-tow-picture{
     position: relative;
@@ -571,3 +572,133 @@ nav ul {
         min-width: auto;
     }
     } 
+    .section-four{
+        display: flex;
+        flex-direction: column;
+
+    }
+    .section-four > img{
+        width: 100%;
+    }
+    .section-four-div {
+        display: flex;
+        flex-direction: column;
+        padding: 70px;
+    }
+    .section-four-div h1 {
+        color: white;
+        font-size: 3.5rem;
+        font-weight: 700;
+        line-height: 130%;
+    }
+    .section-four-div p{
+        color: white;
+        font: 1rem;
+        font-weight: 300;
+        line-height: 150%;
+        margin: 25px 0 43px 0;
+    }
+    .section-four-buttons button{
+        background-color: transparent;
+        border: none;
+        margin-right: 27px;
+    }
+    @media screen and (min-width : 900px){
+        .section-four > img{
+        width: 50%;
+        order: 2;
+        }
+        .section-four{
+        display: flex;
+        flex-direction: row;}
+        .section-four-div{
+            width: 50%;
+            order: 1;
+            margin-top: 50px;
+        }
+    }
+    footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        margin: 100px 70px;
+    }
+    .footer-first-div{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        margin: 30px 0;
+    }
+    .footer-first-div div{
+       display: flex;
+       flex-direction: row;
+       align-items: center;
+       gap: 20px
+    }
+     .footer-first-div h3{
+        color: #F65F5F;
+        font-size: 2rem;
+        font-weight: 600;
+     }
+     .footer-first-div p{
+        color: white;
+        font-size: 1rem;
+        font-weight: 300;
+        max-width: 350px;
+     }
+     .footer-second-div{
+        display: flex;
+        flex-direction: row;
+        gap: 80px;
+        margin: 30px 0;
+     }
+     .footer-second-div ul li {
+        color: white;
+        font-size: 1rem;
+        font-weight: 400;
+        margin: 20px 0;
+     }
+     .footer-third-div{
+        display: flex;
+        flex-direction: column;
+        gap:30px;
+     }
+     .footer-third-div h3{
+        font-size: 1.5rem;
+        color: #F65F5F;
+        width: 600;
+     }
+     .footer-third-div p{
+        color: white;
+        font-size: 1rem;
+        font-weight: 300;
+        line-height: 150%;
+        max-width: 350px;
+     }
+    
+     .footer-input{
+        background-color: rgba(255, 255, 255, 0.094);
+        width: 205px;
+        height: 50px;
+        border-radius: 100px;
+        padding-left: 15px;
+        border: none;
+     }
+     .footer-input::placeholder{
+        color:rgba(255, 255, 255, 0.422);
+        opacity: 1;
+     }
+     .footer-third-div div button{
+        background-color: #F65F5F;
+        border-radius: 100px;
+        border: none;
+        padding: 16px 20px;
+        font-weight: 500;
+     }
+     @media screen and (min-width : 900px){
+        footer{
+            flex-direction: row;
+            align-items: center;
+            gap: 40px;
+        }
+     }
