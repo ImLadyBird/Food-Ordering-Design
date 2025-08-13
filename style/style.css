@@ -316,42 +316,12 @@ nav ul {
     }
 }
 .section-two{
-    position: relative;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     width: 100%;
     padding: 80px 0;
-}
-.gradient-circle1 {
- background: radial-gradient(circle,#FDCE77, rgba(10, 13, 23, 0.6) );
- width: 215px;
- height: 215px;
- opacity: 80%;
- border-radius: 50%;
- border: none;
- filter: blur(100px);
- left: 100px;
- top: 210px;
- position: absolute;
- z-index: -1;
-}
-.gradient-circle2 {
- background: radial-gradient(circle,#FDCE77, rgba(10, 13, 23, 0.6) );
- width: 215px;
- height: 415px;
- opacity: 80%;
- border-radius: 50%;
- border: none;
- filter: blur(100px);
- right: 100px;
- top: 500px;
- position: absolute;
- z-index: -1;
-}
-.section-two img{
-    width: 100%;
 }
 .section-two > div{
     display: flex;
@@ -411,18 +381,55 @@ nav ul {
     border: none;
     font-size: 1.1rem;
 }
+.section-tow-picture{
+    position: relative;
+    width: 100%;
+    height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+}
+.section-tow-picture img{
+    position: absolute;
+}
+.chef{
+  z-index: 1;
+  top: -52px;
+}
+.background-chef{
+   z-index: 0;
+}
+.circle-chef{
+   z-index: 0;
+   top: -0.01px;
+}
+.bazel-cehf{
+   z-index: 2;
+   top: 400px;
+   left: 60px;
+}
+.beans-chef{
+   z-index: 3;
+   right: 2px;
+}
+.chef-background-desing{
+   z-index: 1;
+   top: -20px;
+   left: -20px;
+}
 @media screen and (min-width : 900px){
     .section-two{
     display: flex;
     flex-direction: row;
     width: 100%;
     position: relative;
-}
-
-.section-two img{
+     }
+    .section-tow-picture{
     width: 50%;
-}
-.section-two > div{
+    margin-top: 150px;
+     }
+    .section-two > div{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -430,12 +437,137 @@ nav ul {
     width: 50%;
     top: 0;
     position: relative;
-}
-.list{
+     }
+    .list{
     display: flex;
     flex-direction: row;
     left: 0;
     margin-bottom: 40px;
     gap: 30px;
-}
-}
+    }
+    .chef{
+    z-index: 1;
+    top: -77px;
+    }
+    .circle-chef{
+    z-index: 0;
+    top: -6px;}
+    .bazel-cehf{
+    z-index: 2;
+    top: 350px;
+    left: 90px;
+    }}
+    .section-three{
+        padding: 120px 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 70px;
+    }
+    .section-three h1{
+        font-size: 3.5rem;
+        font-weight: 700;
+        color: white;
+        text-align: center;
+        max-width: 390px;
+    }
+    .scroll-buttons{
+        display: flex;
+        overflow-x: scroll;
+        scroll-behavior: smooth;
+        flex-wrap: nowrap;
+        gap: 30px;
+        max-width: 350px;
+    }
+    .scroll-buttons::-webkit-scrollbar {
+    display: none;}
+    .scroll-buttons button{
+        color: white;
+        background-color: transparent;
+        border: 2px solid #FFFFFF;
+        border-radius: 100px;
+        padding: 10px 20px;
+        opacity: 60%;
+        flex: 0 0 auto;
+    }
+    .scroll-buttons button:hover{
+        background-color: #F65F5F;
+        border: 2px solid #F65F5F;
+    }
+    @media screen and (min-width : 900px){
+       .scroll-buttons{
+        overflow-x: visible;
+        justify-content: center;
+       }
+    }
+    .section-three-card-container{
+        display: flex;
+        overflow-x: scroll;
+        scroll-behavior: smooth;
+        flex-wrap: nowrap;
+        gap: 30px;
+        padding: 60px;
+        max-width: 490px;
+    }
+    .section-three-card-container > div{
+    background: linear-gradient(179.69deg, rgba(255, 255, 255, 0.304) -40.53%, #f54747e5 303.75%);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    text-align: center;
+    padding: 0 30px;
+    margin-top: 55px;
+    color: white;
+    min-width: 400px;
+    }
+    .card-pic-section-three{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    }
+    .card-pic-section-three img{
+    position: absolute;
+    top: -110px;
+    }
+    .section-three-card-container h3{
+    color: #F65F5F;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+     } 
+    .section-three-card-container > div p{
+    color: #FFFFFF;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 150%;
+    opacity: 80%;
+    margin-bottom: 70px;
+    }
+    .section-three-button{
+        position: relative;
+        display: flex;
+        justify-content: center;
+    }
+    .section-three-button button{
+        background-color: #F65F5F;
+        border-radius: 100px;
+        border: none;
+        color: black;
+        padding: 20px 30px;
+        position: absolute;
+        bottom: -30px;
+        font-size: 1.5rem;
+    }
+    @media screen and (min-width : 900px){
+       .section-three-card-container{
+        overflow-x: visible;
+        justify-content: space-between;
+        max-width: none;
+    }
+       .section-three-card-container > div{
+        min-width: auto;
+    }
+    } 
